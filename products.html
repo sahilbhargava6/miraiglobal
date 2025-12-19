@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Products | PolyMaster</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--bg:#f7fafc; --muted:#6b7280; --primary:#0f172a; --accent:#0ea5a4; --brand:#1d4ed8}
+    html,body{height:100%}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:var(--bg); color:var(--primary); -webkit-font-smoothing:antialiased}
+
+    /* Navbar (consistent with index) */
+    .navbar{backdrop-filter:blur(6px); background:transparent; padding:.9rem 0; transition:background .2s ease,box-shadow .2s ease}
+    .navbar.scrolled{background:rgba(11,16,32,0.75); box-shadow:0 8px 30px rgba(2,6,23,.32)}
+    .navbar.scrolled .nav-link{color:#ffffff}
+    .navbar .nav-inner{max-width:1100px;margin:0 auto; display:flex; align-items:center; gap:1rem}
+    .navbar-brand{position:relative; z-index:1060; margin-right:auto}
+    .navbar-brand img{height:68px; display:block}
+    .nav-link{color:var(--primary); font-weight:600}
+
+    /* Page layout */
+    main{padding-top:var(--nav-offset,96px)}
+    .section-label{font-size:.75rem;color:var(--muted);text-transform:uppercase}
+    .section-title{font-weight:800}
+
+    /* Product cards */
+    .product-card{border-radius:.85rem;background:#fff;border:1px solid #e9eef6;transition:transform .28s cubic-bezier(.2,.9,.2,1),box-shadow .28s;box-shadow:0 10px 30px rgba(2,6,23,.04);display:flex;flex-direction:column}
+    .product-card img{height:200px;object-fit:cover;border-radius:.6rem}
+    .product-card .meta{padding:1rem 0}
+    .product-card .btn{margin-top:auto}
+    .product-card:hover{transform:translateY(-8px);box-shadow:0 26px 60px rgba(2,6,23,.12)}
+
+    /* Footer (modern) */
+    .site-footer{background:linear-gradient(180deg,#050812,#071226);color:#cbd5e1;padding:2.5rem 0;font-size:.95rem}
+    .site-footer a{color:rgba(255,255,255,.88);text-decoration:none}
+    .site-footer a:hover{color:#cfe9ff}
+    .site-footer .footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+    .site-footer .footer-brand{display:flex;flex-direction:column;gap:.5rem}
+    .site-footer .footer-brand img{height:48px}
+    .site-footer .footer-links{display:flex;gap:2rem;flex-wrap:wrap}
+    .site-footer .link-column{min-width:140px}
+    .site-footer h6{color:rgba(255,255,255,.9);margin-bottom:.6rem}
+    .site-footer .newsletter{display:flex;gap:.5rem;align-items:center}
+    .site-footer .newsletter input{flex:1;padding:.6rem .8rem;border-radius:.5rem;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.03);color:inherit}
+    .site-footer .socials{display:flex;gap:.6rem;margin-top:.6rem}
+    .site-footer .socials a{width:36px;height:36px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.03);color:inherit}
+           .site-footer .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .04);
+    margin-top: 1.6rem;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: row;
+}
+    .site-footer .footer-bottom .muted{color:rgba(255,255,255,.45)}
+
+    @media (max-width:991px){ .navbar-brand{margin-right:0;margin-left:1rem} .navbar .nav-inner{padding:0 1rem} }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="nav-inner">
+      <a class="navbar-brand" href="index.html"><img src="logo.png" alt="PolyMaster"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3 justify-content-center align-items-center">
+          <li class="nav-item"><a class="nav-link" href="products.html">Grades</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5" style="padding-top:130px !important;">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <div>
+          <div class="section-label">Product Portfolio</div>
+          <h1 class="h3 section-title mt-1">Our Grades</h1>
+        </div>
+        <a href="index1.html" class="btn btn-link">Back to Home</a>
+      </div>
+
+      <div class="row g-4">
+        <!-- Use Bootstrap cards in a responsive grid -->
+        <div class="col-sm-6 col-md-4">
+          <article class="product-card p-3 h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1581091012184-7f1c4f2d66d1?auto=format&fit=crop&w=1200&q=60" class="img-fluid rounded mb-3" alt="PA6 GF30">
+            <div class="meta">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-light text-dark">PA6</span>
+                <div class="small text-muted">Glass-filled nylon</div>
+              </div>
+              <h3 class="h5 mb-1">PA6 GF30</h3>
+              <p class="small text-muted mb-3">Balanced stiffness and toughness for structural applications.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a href="product-pa6-gf30.html" class="btn btn-sm btn-primary">View details</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <article class="product-card p-3 h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1581091012184-7f1c4f2d66d1?auto=format&fit=crop&w=1200&q=60" class="img-fluid rounded mb-3" alt="PA6 GF50">
+            <div class="meta">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-light text-dark">PA6</span>
+                <div class="small text-muted">High glass</div>
+              </div>
+              <h3 class="h5 mb-1">PA6 GF50</h3>
+              <p class="small text-muted mb-3">High stiffness for heavy structural parts.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a href="product-pa6-gf50.html" class="btn btn-sm btn-primary">View details</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <article class="product-card p-3 h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1536305030012-7a2b0f9b6f8f?auto=format&fit=crop&w=1200&q=60" class="img-fluid rounded mb-3" alt="PP Talc20">
+            <div class="meta">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-light text-dark">PP</span>
+                <div class="small text-muted">Mineral-filled</div>
+              </div>
+              <h3 class="h5 mb-1">PP Talc20</h3>
+              <p class="small text-muted mb-3">Improved stiffness with controlled finish.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a href="product-pp-talc20.html" class="btn btn-sm btn-primary">View details</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <article class="product-card p-3 h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1536305030012-7a2b0f9b6f8f?auto=format&fit=crop&w=1200&q=60" class="img-fluid rounded mb-3" alt="PP LGF30">
+            <div class="meta">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-light text-dark">PP</span>
+                <div class="small text-muted">Long glass</div>
+              </div>
+              <h3 class="h5 mb-1">PP LGF30</h3>
+              <p class="small text-muted mb-3">High strength and creep resistance.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a href="product-pp-lgf30.html" class="btn btn-sm btn-primary">View details</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <article class="product-card p-3 h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1556761175-129418cb2dfe?auto=format&fit=crop&w=1200&q=60" class="img-fluid rounded mb-3" alt="ABS High Gloss">
+            <div class="meta">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-light text-dark">ABS</span>
+                <div class="small text-muted">Surface grade</div>
+              </div>
+              <h3 class="h5 mb-1">ABS High-Gloss</h3>
+              <p class="small text-muted mb-3">Aesthetic high-gloss grade for visible parts.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a href="product-abs-hg.html" class="btn btn-sm btn-primary">View details</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER (copied from index) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html"><img src="logo.png" alt="PolyMaster"></a>
+        <p class="small muted">Materials engineering partner for customised thermoplastic compounds.</p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h4v16H4zM6 2a2 2 0 100 4 2 2 0 000-4zM10 9h4v2.2c.6-1 2.2-1.2 3.2-1.2 3.2 0 3.6 2.2 3.6 5v6h-4v-5.4c0-1.3 0-3-1.8-3s-2 1.4-2 2.9V22h-4V9z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" title="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 7.5c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.5-1.8-.7.4-1.5.7-2.3.9C17 6 16 5.5 15 5.5c-1.9 0-3.2 1.8-2.8 3.6-2.3-.1-4.4-1.2-5.8-2.9-.8 1.3-.4 3 1 3.8-.5 0-1-.1-1.5-.4 0 1.4 1 2.6 2.5 2.9-.5.1-1 .1-1.5 0 .4 1.4 1.8 2.4 3.4 2.4C8.5 18 6 18.8 3.8 18c2 1.2 4.4 1.9 6.9 1.9 8.2 0 12.7-6.8 12.7-12.7v-.6c.8-.6 1.5-1.3 2-2.2-.7.3-1.5.5-2.3.6z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" title="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 2H2v20h11v-7h-3v-3h3v-2.2C13 6 15 4 18 4c1 0 2 0 2 .1V7h-1c-1 0-1 .6-1 1.2V11h3l-1 3h-2v7h4V2z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-links">
+          <div class="link-column">
+            <h6>Products</h6>
+            <ul class="list-unstyled small">
+              <li><a href="products.html">Grades</a></li>
+              <li><a href="#portfolio">Selected</a></li>
+              <li><a href="products.html">All Families</a></li>
+            </ul>
+          </div>
+          <div class="link-column">
+            <h6>Company</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div class="link-column">
+            <h6>Support</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">Datasheets</a></li>
+              <li><a href="#">Quality</a></li>
+              <li><a href="#">Shipping</a></li>
+            </ul>
+          </div>
+
+          <div class="link-column">
+            <h6>Stay up to date</h6>
+            <div class="newsletter">
+              <input type="email" placeholder="Your email" aria-label="email">
+              <button class="btn btn-primary btn-sm">Subscribe</button>
+            </div>
+            <div class="small muted mt-2">We send occasional product updates and technical notes.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="muted">© 2025 Mirai Global — All rights reserved</div>
+      <div class="muted">Designed for modern B2B manufacturers</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function(){
+      const nav = document.querySelector('.navbar');
+      function onScroll(){ if(nav){ if(window.scrollY>180) nav.classList.add('scrolled'); else nav.classList.remove('scrolled'); } }
+      function updateOffset(){
+        if(!nav){ document.documentElement.style.setProperty('--nav-offset','96px'); return; }
+        const h = Math.ceil(nav.getBoundingClientRect().height);
+        document.documentElement.style.setProperty('--nav-offset', h + 'px');
+      }
+      document.addEventListener('scroll', onScroll, {passive:true});
+      window.addEventListener('resize', updateOffset);
+
+      // Recompute when page finishes loading (images, fonts) and a couple of short delays
+      window.addEventListener('load', function(){ updateOffset(); onScroll(); setTimeout(updateOffset, 120); setTimeout(updateOffset, 500); });
+
+      // If nav contains images that load later, update after each loads
+      if(nav){ const imgs = nav.querySelectorAll('img'); imgs.forEach(img=>{ if(!img.complete) img.addEventListener('load', updateOffset); }); }
+
+      // initial attempt
+      updateOffset(); onScroll();
+    })();
+  </script>
+</body>
+</html>

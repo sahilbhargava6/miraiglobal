@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PolyMaster — Materials Engineering</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      :root{
+        --bg:#f7fafc; --muted:#6b7280; --primary:#0f172a; --accent:#0ea5a4; --brand:#1d4ed8;
+      }
+      html,body{height:100%}
+      body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:var(--bg); color:var(--primary); -webkit-font-smoothing:antialiased}
+
+      /* Navbar */
+      .navbar{backdrop-filter:blur(6px); background:transparent; padding:.9rem 0; transition:background .2s ease,box-shadow .2s ease}
+      .navbar.scrolled{background:rgba(11,16,32,0.75); box-shadow:0 8px 30px rgba(2,6,23,.32)}
+      .navbar.scrolled .nav-link{color:#ffffff}
+      .navbar.scrolled .nav-link:hover{color:#cfe9ff}
+      .navbar.scrolled .navbar-brand img{filter:none}
+      .navbar.scrolled .navbar-toggler{border-color:rgba(255,255,255,.14)}
+      .navbar.scrolled .navbar-toggler-icon{filter:invert(1) brightness(1.6) contrast(1.2)}
+      .navbar .nav-inner{max-width:1100px;margin:0 auto; display:flex; align-items:center; gap:1rem}
+      .navbar-brand{position:relative; left:auto; transform:none; z-index:1060; margin-right:auto}
+      .navbar-brand img{height:68px; display:block}
+      .nav-link{color:var(--primary); font-weight:600}
+
+      /* Hero */
+      /* Hero: slightly darker overlay for better contrast */
+      .hero{min-height:78vh; display:flex; align-items:center; background:linear-gradient(180deg, rgba(8,16,35,.72), rgba(8,16,35,.72)), url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=1600&q=60'); background-size:cover; background-position:center}
+      .hero .eyebrow{display:inline-block;padding:.35rem .7rem;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-weight:700;font-size:.8rem}
+      .hero h1{color:#fff;font-size:clamp(2rem,4.2vw,3.4rem);line-height:1.02;font-weight:800;margin-top:.6rem}
+      .hero p{color:rgba(255,255,255,.9);max-width:56rem}
+
+      <!doctype html>
+      <html lang="en">
+        <head>
+          <meta charset="utf-8" />
+          <meta name="viewport" content="width=device-width,initial-scale=1" />
+          <title>PolyMaster — Materials Engineering</title>
+          <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+          <style>
+            :root{
+              --bg:#f7fafc; --muted:#6b7280; --primary:#0f172a; --accent:#0ea5a4; --brand:#1d4ed8;
+            }
+            html,body{height:100%}
+            body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:var(--bg); color:var(--primary); -webkit-font-smoothing:antialiased}
+
+            /* Navbar */
+            .navbar{backdrop-filter:blur(6px); background:transparent; padding:.9rem 0; transition:background .2s ease,box-shadow .2s ease}
+            .navbar.scrolled{background:rgba(11,16,32,0.9); box-shadow:0 6px 24px rgba(2,6,23,.28)}
+            .navbar.scrolled .nav-link{color:#ffffff}
+            .navbar.scrolled .navbar-brand img{filter:none}
+            .navbar .nav-inner{max-width:1100px;margin:0 auto; display:flex; align-items:center; gap:1rem}
+            .navbar-brand{position:relative; left:auto; transform:none; z-index:1060; margin-right:auto}
+            .navbar-brand img{height:68px; display:block}
+            .nav-link{color:var(--primary); font-weight:600}
+
+            /* Hero */
+            .hero{min-height:78vh; display:flex; align-items:center; background:linear-gradient(180deg, rgba(8,16,35,.6), rgba(8,16,35,.6)), url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=1600&q=60'); background-size:cover; background-position:center}
+            .hero .eyebrow{display:inline-block;padding:.35rem .7rem;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-weight:700;font-size:.8rem}
+            .hero h1{color:#fff;font-size:clamp(2rem,4.2vw,3.4rem);line-height:1.02;font-weight:800;margin-top:.6rem}
+            .hero p{color:rgba(255,255,255,.9);max-width:56rem}
+
+            /* Sections */
+            section{padding:4rem 0}
+            .card-ghost{background:#fff;border-radius:.75rem;padding:1.5rem;box-shadow:0 12px 30px rgba(2,6,23,.04)}
+            .service-ico{width:62px;height:62px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eef2ff,#fff);font-size:1.6rem;color:var(--brand)}
+
+            /* Portfolio */
+            .product-thumb{height:220px;object-fit:cover;border-radius:.5rem}
+
+            /* Modern portfolio grid */
+            .portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem}
+            .portfolio-card{background:#fff;border-radius:.75rem;overflow:hidden;display:flex;flex-direction:column;transition:transform .28s cubic-bezier(.2,.9,.2,1),box-shadow .28s;box-shadow:0 10px 30px rgba(2,6,23,.04)}
+            .portfolio-card img{width:100%;height:180px;object-fit:cover}
+            .portfolio-card .meta{padding:1rem 1rem 1.25rem;display:flex;flex-direction:column;gap:.45rem}
+            .portfolio-card .meta .title{font-weight:700;color:var(--primary)}
+            .portfolio-card .meta .subtitle{font-size:.9rem;color:var(--muted)}
+            .portfolio-card:hover{transform:translateY(-8px);box-shadow:0 26px 60px rgba(2,6,23,.14)}
+            .portfolio-card .actions{margin-top:auto;display:flex;gap:.5rem;opacity:0;transition:opacity .22s ease}
+            .portfolio-card:hover .actions{opacity:1}
+            .portfolio-badge{font-size:.75rem;padding:.25rem .6rem;border-radius:999px;background:linear-gradient(135deg,#eef2ff,#fff);color:var(--brand);font-weight:700}
+            @media (min-width:992px){ .product-thumb{height:200px} }
+
+            /* Glimpse cards */
+            .glimpse-card{background:#ffffff;border-radius:.65rem;padding:1.6rem;box-shadow:0 18px 40px rgba(2,6,23,.06);min-height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+            .glimpse-card .glimpse-icon{opacity:.95;color:#6b7280}
+
+            /* Contact */
+            .contact-card{border-radius:.8rem;padding:1.25rem;background:#fff;box-shadow:0 10px 30px rgba(2,6,23,.04)}
+
+            /* Footer (modern) */
+            .site-footer{background:linear-gradient(180deg,#050812,#071226);color:#cbd5e1;padding:3.5rem 0;font-size:.95rem}
+            .site-footer a{color:rgba(255,255,255,.88);text-decoration:none}
+            .site-footer a:hover{color:#cfe9ff}
+            .site-footer .footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+            .site-footer .footer-brand{display:flex;flex-direction:column;gap:.5rem}
+            .site-footer .footer-brand img{height:48px}
+            .site-footer .footer-links{display:flex;gap:2rem;flex-wrap:wrap}
+            .site-footer .link-column{min-width:140px}
+            .site-footer h6{color:rgba(255,255,255,.9);margin-bottom:.6rem}
+            .site-footer .newsletter{display:flex;gap:.5rem;align-items:center}
+            .site-footer .newsletter input{flex:1;padding:.6rem .8rem;border-radius:.5rem;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.03);color:inherit}
+            .site-footer .newsletter button{white-space:nowrap}
+            .site-footer .socials{display:flex;gap:.6rem;margin-top:.6rem}
+            .site-footer .socials a{width:36px;height:36px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.03);color:inherit}
+         .site-footer .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .04);
+    margin-top: 1.6rem;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: row;
+}
+            .site-footer .footer-bottom .muted{color:rgba(255,255,255,.45)}
+            @media (min-width:900px){ .site-footer .footer-inner{grid-template-columns:460px 1fr} }
+            @media (max-width:768px){ .site-footer{padding:2rem 0} .site-footer .footer-inner{grid-template-columns:1fr} .site-footer .footer-bottom{flex-direction:column;align-items:flex-start} }
+
+            @media (max-width:991px){ .navbar-brand{position:relative; left:0; transform:none; margin-right:0; margin-left:1rem} .navbar .nav-inner{padding:0 1rem} }
+          </style>
+        </head>
+        <body>
+          <!-- NAV -->
+          <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="nav-inner">
+              <a class="navbar-brand" href="index.html"><img src="logo.png" alt="PolyMaster"></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3 justify-content-center align-items-center">
+                  <li class="nav-item"><a class="nav-link" href="products.html">Grades</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+
+          <!-- HERO -->
+          <header class="hero">
+            <div class="container text-center text-md-start">
+              <div class="row align-items-center">
+                <div class="col-lg-7">
+                  <span class="eyebrow">Materials Engineering</span>
+                  <h1 class="mt-3">High-performance thermoplastic compounds, engineered for reliability.</h1>
+                  <p class="lead mt-3">We develop application-driven polymer compounds for automotive, electronics and consumer industries — tailored mechanical, flame-retardant and aesthetic solutions with rapid sampling.</p>
+                  <div class="d-flex gap-3 mt-4 flex-wrap">
+                    <a class="btn btn-lg btn-light rounded-pill" href="products.html">Explore Grades</a>
+                    <a class="btn btn-lg btn-outline-light rounded-pill" href="#contact">Request Datasheet</a>
+                  </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                  <!-- decorative card -->
+                  <div class="card-ghost ms-auto" style="max-width:360px;">
+                    <h5 class="mb-2">Trusted by manufacturers</h5>
+                    <p class="small text-muted mb-2">ISO 9001 certified | IATF 16949 support | RoHS/REACH compliant grades</p>
+                    <div class="d-flex gap-2 mt-2">
+                      <div class="badge bg-light text-dark">ISO 9001</div>
+                      <div class="badge bg-light text-dark">IATF 16949</div>
+                      <div class="badge bg-light text-dark">RoHS</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <!-- ABOUT -->
+          <section id="about">
+            <div class="text-center mb-4">
+              <h3 style="display:inline-block;color:#000000;padding:.25rem .6rem;border-radius:.15rem;">About Us</h3>
+            </div>
+            <div class="container">
+              <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                  <div class="rounded overflow-hidden shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=60" alt="Lab" class="img-fluid">
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <h2 class="h3">Engineering polymer solutions for performance and production</h2>
+                  <p class="text-muted">PolyMaster delivers custom-compounded thermoplastics with consistent batch quality, fast sampling and application support. Our team collaborates on material selection, process optimization and qualification.</p>
+                  <a href="products.html" class="btn btn-primary rounded-pill mt-3">View Product Families</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SERVICES -->
+          <section id="services" class="bg-light">
+            <div class="container">
+              <div class="row g-4 text-center">
+                <div class="col-md-4">
+                  <div class="card-ghost">
+                    <div class="service-ico mb-3">🔬</div>
+                    <h5>R&D & Formulation</h5>
+                    <p class="small text-muted">Material formulation, performance testing and flame-retardant options.</p>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card-ghost">
+                    <div class="service-ico mb-3">⚙️</div>
+                    <h5>Process Support</h5>
+                    <p class="small text-muted">Moulding trials, process optimisation and troubleshooting.</p>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card-ghost">
+                    <div class="service-ico mb-3">🎨</div>
+                    <h5>Colour & Finish</h5>
+                    <p class="small text-muted">Colour matching, surface control and aesthetics for visible parts.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+            <!-- Glimpse of Our Company -->
+        <section class="glimpse-section py-5">
+          <div class="container">
+            <div class="text-center mb-4">
+              <h3 style="display:inline-block;color:#000000;padding:.25rem .6rem;border-radius:.15rem;">Glimpse of Our Company</h3>
+            </div>
+            <div class="row g-4 justify-content-center">
+              <div class="col-md-6 col-lg-2">
+                <div class="glimpse-card p-4 h-100 text-center">
+                  <div class="glimpse-icon mb-3">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3" stroke="#6b7280" stroke-width="1.2"/><path d="M4 20c0-3.314 2.686-6 6-6h4c3.314 0 6 2.686 6 6" stroke="#6b7280" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <h6 class="mb-2">GST Number</h6>
+                  <div class="small text-muted">07AAKCP9804E1Z9</div>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-lg-2">
+                <div class="glimpse-card p-4 h-100 text-center">
+                  <div class="glimpse-icon mb-3">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" stroke="#6b7280" stroke-width="1.2"/><path d="M4 20c0-2.5 3.6-4 8-4s8 1.5 8 4" stroke="#6b7280" stroke-width="1.2" stroke-linecap="round"/></svg>
+                  </div>
+                  <h6 class="mb-2">Founder</h6>
+                  <div class="small text-muted">Mr. Suresh Goyal</div>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-lg-2">
+                <div class="glimpse-card p-4 h-100 text-center">
+                  <div class="glimpse-icon mb-3">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="7" width="18" height="12" rx="2" stroke="#6b7280" stroke-width="1.2"/><path d="M7 7V4h10v3" stroke="#6b7280" stroke-width="1.2" stroke-linecap="round"/></svg>
+                  </div>
+                  <h6 class="mb-2">Nature of Business</h6>
+                  <div class="small text-muted">Manufacturer, Exporter & Supplier</div>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-lg-2">
+                <div class="glimpse-card p-4 h-100 text-center">
+                  <div class="glimpse-icon mb-3">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 21h18" stroke="#6b7280" stroke-width="1.2" stroke-linecap="round"/><path d="M7 21V10h10v11" stroke="#6b7280" stroke-width="1.2" stroke-linecap="round"/></svg>
+                  </div>
+                  <h6 class="mb-2">Year of Establishment</h6>
+                  <div class="small text-muted">1979</div>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-lg-2">
+                <div class="glimpse-card p-4 h-100 text-center">
+                  <div class="glimpse-icon mb-3">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3" stroke="#6b7280" stroke-width="1.2"/><path d="M4 20c0-3.314 2.686-6 6-6h4c3.314 0 6 2.686 6 6" stroke="#6b7280" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <h6 class="mb-2">Number of Employees</h6>
+                  <div class="small text-muted">350 - 400 people</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+          <!-- PORTFOLIO -->
+          <section id="portfolio">
+            <div class="container">
+              <div class="d-flex justify-content-between align-items-end mb-4">
+                <div>
+                  <div class="small text-uppercase text-muted">Latest grades</div>
+                  <h3 class="mb-0">Selected Products</h3>
+                </div>
+                <a href="products.html" class="btn btn-outline-secondary">View all grades</a>
+              </div>
+
+              <div class="portfolio-grid">
+                <article class="portfolio-card">
+                  <img src="https://images.unsplash.com/photo-1581091012184-7f1c4f2d66d1?auto=format&fit=crop&w=1200&q=60" alt="PA6 GF30">
+                  <div class="meta">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                      <span class="portfolio-badge">PA6</span>
+                      <div class="small text-muted">Glass-filled nylon</div>
+                    </div>
+                    <div class="title">PA6 GF30</div>
+                    <div class="subtitle">Glass-filled nylon for structural parts — high stiffness & dimensional stability.</div>
+                    <div class="actions">
+                      <a href="product-pa6-gf30.html" class="btn btn-sm btn-primary">View details</a>
+                      <a href="products.html" class="btn btn-sm btn-outline-secondary">Enquire</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="portfolio-card">
+                  <img src="https://images.unsplash.com/photo-1536305030012-7a2b0f9b6f8f?auto=format&fit=crop&w=1200&q=60" alt="PP Talc20">
+                  <div class="meta">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                      <span class="portfolio-badge">PP</span>
+                      <div class="small text-muted">Mineral-filled</div>
+                    </div>
+                    <div class="title">PP Talc20</div>
+                    <div class="subtitle">Talc-filled polypropylene for improved stiffness and surface finish.</div>
+                    <div class="actions">
+                      <a href="product-pp-talc20.html" class="btn btn-sm btn-primary">View details</a>
+                      <a href="products.html" class="btn btn-sm btn-outline-secondary">Enquire</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="portfolio-card">
+                  <img src="https://images.unsplash.com/photo-1556761175-129418cb2dfe?auto=format&fit=crop&w=1200&q=60" alt="ABS HG">
+                  <div class="meta">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                      <span class="portfolio-badge">ABS</span>
+                      <div class="small text-muted">Surface grades</div>
+                    </div>
+                    <div class="title">ABS HG</div>
+                    <div class="subtitle">Aesthetic, high-gloss ABS grades with controlled flow and finish.</div>
+                    <div class="actions">
+                      <a href="product-abs-hg.html" class="btn btn-sm btn-primary">View details</a>
+                      <a href="products.html" class="btn btn-sm btn-outline-secondary">Enquire</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- CONTACT -->
+          <section id="contact">
+            <div class="container">
+              <div class="row g-4">
+                <div class="col-lg-7">
+                  <div class="contact-card">
+                    <h4>Tell us about your requirement</h4>
+                    <p class="small text-muted">Share part details, environment and volumes — our application engineers will respond with options and sampling timelines.</p>
+                    <form>
+                      <div class="row g-3">
+                        <div class="col-md-6"><input class="form-control" placeholder="Full name"/></div>
+                        <div class="col-md-6"><input class="form-control" placeholder="Company"/></div>
+                        <div class="col-md-6"><input class="form-control" placeholder="Email" type="email"/></div>
+                        <div class="col-md-6"><input class="form-control" placeholder="Phone"/></div>
+                        <div class="col-12"><textarea class="form-control" rows="5" placeholder="Message / grade details"></textarea></div>
+                        <div class="col-12 d-flex gap-3"><button class="btn btn-primary rounded-pill">Submit enquiry</button><a class="btn btn-outline-secondary rounded-pill" href="#">Request sample</a></div>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+                <aside class="col-lg-5">
+                  <div class="card-ghost h-100">
+                    <h6>Head Office</h6>
+                    <p class="small text-muted mb-2">291F, Sector 6, IMT Manesar, Gurgaon, Haryana – 122050, India</p>
+                    <p class="small mb-1"><strong>Phone:</strong> +91-98XXXXXXXX</p>
+                    <p class="small mb-1"><strong>Email:</strong> info@example.com</p>
+                    <div class="mt-3"><iframe src="https://maps.google.com/maps?q=Gurgaon&t=&z=11&ie=UTF8&iwloc=&output=embed" style="width:100%;height:180px;border:0;" allowfullscreen loading="lazy"></iframe></div>
+                  </div>
+                </aside>
+              </div>
+            </div>
+          </section>
+
+          <!-- FOOTER -->
+          <footer class="site-footer">
+            <div class="footer-inner">
+              <div class="footer-brand">
+                <a href="index.html"><img src="logo.png" alt="PolyMaster"></a>
+                <p class="small muted">Materials engineering partner for customised thermoplastic compounds.</p>
+                <div class="socials">
+                  <a href="#" aria-label="LinkedIn" title="LinkedIn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h4v16H4zM6 2a2 2 0 100 4 2 2 0 000-4zM10 9h4v2.2c.6-1 2.2-1.2 3.2-1.2 3.2 0 3.6 2.2 3.6 5v6h-4v-5.4c0-1.3 0-3-1.8-3s-2 1.4-2 2.9V22h-4V9z" fill="currentColor"/></svg>
+                  </a>
+                  <a href="#" aria-label="Twitter" title="Twitter">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 7.5c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.5-1.8-.7.4-1.5.7-2.3.9C17 6 16 5.5 15 5.5c-1.9 0-3.2 1.8-2.8 3.6-2.3-.1-4.4-1.2-5.8-2.9-.8 1.3-.4 3 1 3.8-.5 0-1-.1-1.5-.4 0 1.4 1 2.6 2.5 2.9-.5.1-1 .1-1.5 0 .4 1.4 1.8 2.4 3.4 2.4C8.5 18 6 18.8 3.8 18c2 1.2 4.4 1.9 6.9 1.9 8.2 0 12.7-6.8 12.7-12.7v-.6c.8-.6 1.5-1.3 2-2.2-.7.3-1.5.5-2.3.6z" fill="currentColor"/></svg>
+                  </a>
+                  <a href="#" aria-label="Facebook" title="Facebook">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 2H2v20h11v-7h-3v-3h3v-2.2C13 6 15 4 18 4c1 0 2 0 2 .1V7h-1c-1 0-1 .6-1 1.2V11h3l-1 3h-2v7h4V2z" fill="currentColor"/></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div>
+                <div class="footer-links">
+                  <div class="link-column">
+                    <h6>Products</h6>
+                    <ul class="list-unstyled small">
+                      <li><a href="products.html">Grades</a></li>
+                      <li><a href="#portfolio">Selected</a></li>
+                      <li><a href="products.html">All Families</a></li>
+                    </ul>
+                  </div>
+                  <div class="link-column">
+                    <h6>Company</h6>
+                    <ul class="list-unstyled small">
+                      <li><a href="#about">About</a></li>
+                      <li><a href="#contact">Contact</a></li>
+                      <li><a href="#">Careers</a></li>
+                    </ul>
+                  </div>
+                  <div class="link-column">
+                    <h6>Support</h6>
+                    <ul class="list-unstyled small">
+                      <li><a href="#">Datasheets</a></li>
+                      <li><a href="#">Quality</a></li>
+                      <li><a href="#">Shipping</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="link-column">
+                    <h6>Stay up to date</h6>
+                    <div class="newsletter">
+                      <input type="email" placeholder="Your email" aria-label="email">
+                      <button class="btn btn-primary btn-sm">Subscribe</button>
+                    </div>
+                    <div class="small muted mt-2">We send occasional product updates and technical notes.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-bottom">
+              <div class="muted">© 2025 Mirai Global — All rights reserved</div>
+              <div class="muted">Designed for modern B2B manufacturers</div>
+            </div>
+          </footer>
+
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+          <script>
+            // navbar background on scroll (threshold increased so hero stays visible)
+            (function(){ const nav = document.querySelector('.navbar'); function onScroll(){ if(window.scrollY>180) nav.classList.add('scrolled'); else nav.classList.remove('scrolled'); } document.addEventListener('scroll', onScroll, {passive:true}); onScroll(); })();
+          </script>
+        </body>
+      </html>
