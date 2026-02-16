@@ -26,6 +26,41 @@
   updateOffset(); onScroll();
 })();
 
+// Mobile navbar slide-out animation with blur effect
+(function(){
+  const navCollapse = document.querySelector('.navbar-collapse');
+  const navToggler = document.querySelector('.navbar-toggler');
+  const navbar = document.querySelector('.navbar');
+
+  if (!navCollapse || !navToggler) return;
+
+  // Handle closing animation
+  navCollapse.addEventListener('hide.bs.collapse', function() {
+    navCollapse.classList.add('collapsing');
+    navbar.classList.remove('show');
+  });
+
+  navCollapse.addEventListener('hidden.bs.collapse', function() {
+    navCollapse.classList.remove('collapsing');
+  });
+
+  // Handle opening animation
+  navCollapse.addEventListener('show.bs.collapse', function() {
+    navCollapse.classList.remove('collapsing');
+    navbar.classList.add('show');
+  });
+
+  // Close menu when clicking on a nav link
+  const navLinks = document.querySelectorAll('.navbar-collapse .nav-link');
+  navLinks.forEach(link => {
+    link.addEventListener('click', function() {
+      if (navToggler.offsetHeight > 0) { // Only on mobile
+        navToggler.click();
+      }
+    });
+  });
+})();
+
 // Product Filter Functionality (for products.html)
 document.addEventListener('DOMContentLoaded', function() {
   const filterButtons = document.querySelectorAll('[data-filter]');
@@ -78,3 +113,60 @@ document.addEventListener('DOMContentLoaded', function() {
     card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
   });
 });
+
+// Google Sheets Form Submission Handler
+// Replace 'YOUR_GOOGLE_APPS_SCRIPT_URL' with your deployed Google Apps Script URL
+(function() {
+  const form = document.querySelector('#contactForm');
+  if (!form) return;
+
+  const submitBtn = document.querySelector('#submitBtn');
+  const scriptURL = 'https://script.google.com/macros/s/YOUR_GOOGLE_APPS_SCRIPT_URL/exec';
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    // Disable submit button and show loading state
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<i class="bi bi-hourglass-split me-2"></i>Submitting...';
+
+      let requestBody = new FormData(form);
+
+      fetch(scriptURL, { method: 'POST', body: requestBody })
+        .then(response => {
+          // Reset form
+          form.reset();
+
+          // Show success message
+          submitBtn.classList.remove('btn-primary');
+          submitBtn.classList.add('btn-success');
+          submitBtn.innerHTML = '<i class="bi bi-check-circle me-2"></i>Thank You! We\'ll contact you soon.';
+
+          // Reset button after 5 seconds
+          setTimeout(() => {
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('btn-success');
+            submitBtn.classList.add('btn-primary');
+            submitBtn.innerHTML = originalText;
+          }, 5000);
+        })
+        .catch(error => {
+          console.error('Error!', error.message);
+
+          // Show error message
+          submitBtn.classList.add('btn-danger');
+          submitBtn.innerHTML = '<i class="bi bi-exclamation-circle me-2"></i>Error! Please try again.';
+
+          // Reset button after 3 seconds
+          setTimeout(() => {
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('btn-danger');
+            submitBtn.classList.add('btn-primary');
+            submitBtn.innerHTML = originalText;
+          }, 3000);
+        });
+    }
+  });
+})();

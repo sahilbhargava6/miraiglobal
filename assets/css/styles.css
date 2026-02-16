@@ -1,5 +1,5 @@
 :root{
-  --bg:#f7fafc; --muted:#6b7280; --primary:#0f172a; --accent:#0ea5a4; --brand:#1d4ed8;
+  --bg:#f7fafc; --muted:#6b7280; --primary:#0f172a; --accent:#0ea5a4; --brand:#1d4ed8; --nav-offset:96px;
 }
 html,body{height:100%}
 body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:var(--bg); color:var(--primary); -webkit-font-smoothing:antialiased}
@@ -30,9 +30,112 @@ body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue
 
 /* Mobile navbar styles */
 @media (max-width:991px){
-  .navbar-brand img{height:52px}
-  .navbar .nav-inner{padding:0 1rem}
-  .navbar-collapse{background:#fff; padding:1.5rem 0; margin-top:1rem; border-radius:.5rem; box-shadow:0 10px 30px rgba(2,6,23,.08)}
+  /* Mobile menu animations */
+  @keyframes slideInFromRight {
+    from {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideOutToRight {
+    from {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    to {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+  }
+
+  /* Navbar structure - Logo left, Toggler right */
+  .navbar {position:relative}
+  .navbar .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 1rem;
+  }
+  
+  .navbar-brand {
+    margin-right: 0;
+    margin-left: 0;
+    order: 1;
+    flex-shrink: 0;
+  }
+  
+  .navbar-toggler {
+    order: 2;
+    margin-left: auto;
+    margin-right: 0;
+    flex-shrink: 0;
+    border: 2px solid #f1f5f9;
+    padding: .5rem .75rem;
+    border-radius: .5rem;
+  }
+  
+  .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(29,78,216,.1);
+  }
+  
+  .navbar-brand img {height:52px; display:block}
+  
+  /* Mobile menu slide from right */
+  .navbar-collapse{
+    background:#fff; 
+    padding:1.5rem 0; 
+    border-radius:.5rem; 
+    box-shadow:0 10px 30px rgba(2,6,23,.08);
+    position: fixed;
+    right: 0;
+    top: var(--nav-offset, 96px);
+    width: 100%;
+    max-width: 380px;
+    height: calc(100vh - var(--nav-offset, 96px));
+    overflow-y: auto;
+    animation: slideInFromRight 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    z-index: 1040;
+  }
+
+  .navbar-collapse.collapsing {
+    animation: slideOutToRight 0.35s cubic-bezier(0.7, 0, 0.84, 0) forwards;
+  }
+
+  .navbar-collapse:not(.show) {
+    transform: translateX(100%);
+    visibility: hidden;
+  }
+
+  /* Backdrop blur effect for mobile menu */
+  .navbar::after {
+    content: '';
+    position: fixed;
+    top: var(--nav-offset, 96px);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+    z-index: 1035;
+    pointer-events: none;
+    animation: none;
+    transition: backdrop-filter 0.35s ease, background 0.35s ease;
+    visibility: hidden;
+  }
+
+  .navbar.show::after {
+    backdrop-filter: blur(4px);
+    background: rgba(0, 0, 0, 0.2);
+    pointer-events: auto;
+    visibility: visible;
+  }
+
   .navbar-nav{gap:0 !important}
   .nav-link{padding:1rem 1.5rem; display:block; border-bottom:1px solid #f1f5f9}
   .nav-link.active::after{display:none}
@@ -40,8 +143,14 @@ body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue
   .dropdown-item{padding:.75rem 1rem; font-size:.9rem; border-bottom:1px solid #f9fafb}
   .dropdown-item:last-child{border-bottom:none}
   .dropdown-toggle::after{float:right; margin-top:.5rem}
-  .navbar-toggler{border:2px solid #f1f5f9; padding:.5rem .75rem; border-radius:.5rem}
-  .navbar-toggler:focus{box-shadow:0 0 0 3px rgba(29,78,216,.1)}
+}
+
+/* Extra small devices */
+@media (max-width:575px){
+  .navbar-collapse{
+    max-width: 100%;
+    width: 100%;
+  }
 }
 
 /* Hero */
