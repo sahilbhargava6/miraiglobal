@@ -1,757 +1,619 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>MiraiGlobalPolymers</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/styles.css">
-        </head>
-        <body>
-          <!-- NAV -->
-          <nav class="navbar navbar-expand-lg fixed-top">
-            <div class="nav-inner">
-              <a class="navbar-brand" href="index.html"><img src="logo.png" alt="Mirai Global Polymers"></a>
-              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-              <div class="collapse navbar-collapse" id="mainNav">
-                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3 justify-content-center align-items-center">
-                  <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                      Products
-                    </a>
-                    <ul class="dropdown-menu">
-                      <li><h6 class="dropdown-header">Polypropylene</h6></li>
-                      <li><a class="dropdown-item ps-4" href="product-polypropylene.html">PP Talc Filled</a></li>
-                      <li><a class="dropdown-item ps-4" href="product-polypropylene.html">PP Glass Filled</a></li>
-                      <li><a class="dropdown-item ps-4" href="product-polypropylene.html">PP FR</a></li>
-                      <li><a class="dropdown-item ps-4" href="product-polypropylene.html">UV-Stabilized PP</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><h6 class="dropdown-header">SAN</h6></li>
-                      <li><a class="dropdown-item ps-4" href="product-san.html">Glass Filled</a></li>
-                      <li><a class="dropdown-item ps-4" href="product-san.html">Flame Retardant</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><h6 class="dropdown-header">Other Products</h6></li>
-                      <li><a class="dropdown-item" href="product-abs.html">ABS</a></li>
-                      <li><a class="dropdown-item" href="product-poly-carbonate.html">Poly Carbonate</a></li>
-                      <li><a class="dropdown-item" href="product-pbt.html">PBT</a></li>
-                      <li><a class="dropdown-item" href="product-polyamide.html">Polyamide</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="products.html#custom-colour">Customized Colour Solutions</a></li>
-                      <li><a class="dropdown-item" href="products.html#tailor-made">Tailor-Made Products</a></li>
-                      <li><a class="dropdown-item" href="products.html#engineering">Customized Engineering Compounds</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="products.html">View All Products</a></li>
-                    </ul>
-                  </li>
-                  <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
-                  <li class="nav-item"><a class="nav-link" href="why-mirai.html">Why Mirai</a></li>
-                  <li class="nav-item"><a class="nav-link" href="quality-testing.html">Quality Testing</a></li>
-                  <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-                  <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
-                  <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
-                  <li class="nav-item"><a class="btn btn-warning fw-semibold px-3" style="margin-left: 10px;" href="assets/Mirai Global Polymers.pdf" download><i class="bi bi-download me-1"></i>Company Profile</a></li>
-                </ul>
-              </div>
-            </div>
-          </nav>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mirai Global Polymers Pvt. Ltd. | Engineering Polymer Compounds</title>
+    <meta name="description" content="Mirai Global Polymers Pvt. Ltd. manufactures customized engineering polymer compounds for automotive, electrical, electronics, medical, home appliance, and furniture applications.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Mirai Global Polymers home">
+        <img src="assets/site-images/p01-01-Image11.jpg" alt="Mirai Global Polymers logo">
+      </a>
 
-          <!-- HERO -->
-          <header class="hero">
-            <video class="hero-video" autoplay muted loop playsinline>
-              <source src="video1.mp4" type="video/mp4">
-              Your browser does not support the video tag.
-            </video>
-            <div class="container text-center text-md-start">
-              <div class="row align-items-center">
-                <div class="col-lg-7">
-                  <span class="eyebrow">Materials Engineering</span>
-                  <h1 class="mt-3">Your Trusted Partner in Innovative Polymer Solutions</h1>
-                  <p class="lead mt-3">High-performance polymer compounds engineered for reliability, consistency, and application-focused excellence across industries.</p>
-                  <div class="d-flex gap-3 mt-4 flex-wrap">
-                    <a class="btn btn-lg btn-light rounded-pill" href="products.html">Explore Grades</a>
-                    <a class="btn btn-lg btn-outline-light rounded-pill" href="#contact">Request Datasheet</a>
-                  </div>
-                </div>
-                <div class="col-lg-5 d-none d-lg-block">
-                  <!-- decorative card -->
-                  <div class="card-ghost ms-auto" style="max-width:360px;">
-                    <h5 class="mb-2">Trusted by manufacturers</h5>
-                    <p class="small text-muted mb-2">ISO 9001 certified | IATF 16949 support | RoHS/REACH compliant grades</p>
-                    <div class="d-flex gap-2 mt-2">
-                      <div class="badge bg-light text-dark">ISO 9001</div>
-                      <div class="badge bg-light text-dark">IATF 16949</div>
-                      <div class="badge bg-light text-dark">RoHS</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </header>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
 
-          <!-- ABOUT -->
-          <section id="about" class="about-section-modern py-5">
-            <div class="container">
-              <div class="row align-items-center mb-5">
-                <div class="col-lg-6">
-                  <div class="section-badge mb-3">
-                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">WHO WE ARE</span>
-                  </div>
-                  <h2 class="display-5 fw-bold mb-4">Build Trust, Enable Growth, and Shape a Better Future Together.</h2>
-                  <p class="lead text-muted mb-4"><strong>Mirai Global Polymers Pvt. Ltd.</strong> is a performance-driven polymer compounding company delivering advanced material solutions to meet the evolving needs of modern industries. Built on strong technical expertise and process excellence, we develop polymer compounds that combine consistency, reliability, and application-focused performance.</p>
-                  <p class="text-muted mb-4">At Mirai Global Polymers, quality is embedded in every stage of our process. Through continuous innovation, responsible manufacturing practices, and a strong customer partnership approach, we strive to deliver future-ready polymer solutions that create long-term value across industries.</p>
-                  <p class="text-muted mb-0">Today, Mirai Global Polymers proudly supports industries such as automotive, electrical &amp; electronics, Healthcare and Household Products touching everyday lives through the materials we create. We are a growth-oriented, diversified, and forward-thinking organization committed to innovation that respects both people and the planet. Built on a sustainable foundation, we believe true progress comes from balancing technology with responsibility. Through strong partnerships, global sourcing, and an unwavering focus on customer satisfaction, we strive not just to supply polymers - but to build trust, enable growth, and shape a better future together.</p>
-                </div>
-                <div class="col-lg-6">
-                  <div class="about-image-wrapper">
-                    <video autoplay muted loop playsinline class="img-fluid rounded-4 shadow-lg">
-                      <source src="video2.mp4" type="video/mp4">
-                      Your browser does not support the video tag.
-                    </video>
-                    <div class="about-image-badge">
-                      <div class="badge-content">
-                        <h3 class="h2 fw-bold text-white mb-0">12,000</h3>
-                        <p class="small text-white-50 mb-0">MTPA Capacity</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+      <nav class="site-nav" data-nav>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#tools">Tools</a>
+        <a href="#quality">Quality</a>
+        <a href="#industries">Industries</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-              <div class="row g-4 mb-5">
-                <div class="col-lg-4">
-                  <div class="feature-card h-100">
-                    <div class="feature-icon mb-3">
-                      <i class="bi bi-recycle fs-1 text-primary"></i>
-                    </div>
-                    <h4 class="h5 fw-bold mb-3">What We Do</h4>
-                    <p class="text-muted mb-0">We develop and manufacture high-performance polymer compounds engineered for consistency, reliability, and application-specific performance. Backed by strong technical expertise and process excellence, our materials serve industries including automotive, electrical and electronics, healthcare, and household products - supporting everyday applications with future-ready solutions.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4">
-                  <div class="feature-card h-100">
-                    <div class="feature-icon mb-3">
-                      <i class="bi bi-gear-fill fs-1 text-primary"></i>
-                    </div>
-                    <h4 class="h5 fw-bold mb-3">How We Can Help</h4>
-                    <p class="text-muted mb-0">We partner closely with customers to deliver customized polymer solutions that meet evolving performance, quality, and sustainability needs. Through continuous innovation, responsible manufacturing, global sourcing, and strict quality control, we help businesses improve product performance, ensure long-term reliability, and achieve sustainable growth - while building trust at every stage.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4">
-                  <div class="feature-card h-100">
-                    <div class="feature-icon mb-3">
-                      <i class="bi bi-box-seam fs-1 text-primary"></i>
-                    </div>
-                    <h4 class="h5 fw-bold mb-3">Our Products</h4>
-                    <ul class="list-unstyled text-muted mb-0">
-                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>ABS (high impact, general purpose, heat retardant)</li>
-                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Polypropylene compounds (FR, talc-filled, glass-filled, UV stabilized)</li>
-                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Polycarbonate blends (PC+ABS, PC+PBT, PC FR)</li>
-                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>PBT grades (general purpose, GF, FR, impact modified, PBT+PC)</li>
-                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Polyamide grades (PA6, PA66, PA6/66 with GF 10-50%)</li>
-                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Tailor-made products and customized engineering compounds</li>
-                      <li class="mb-0"><i class="bi bi-check-circle-fill text-success me-2"></i>Customized color solutions</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+      <div class="header-actions">
+        <a class="header-profile" href="assets/mirai-company-profile.pdf" download>Download Profile</a>
+        <a class="header-cta" href="#contact">Get Quote</a>
+      </div>
+    </header>
 
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Engineering Polymer Compounding</p>
+          <h1>Advanced Polymer Solutions for Modern Manufacturing.</h1>
+          <p>Mirai Global Polymers Pvt. Ltd. We manufacture customized engineering polymer compounds including PP, ABS, PA6, PA66, PBT, PC for Automotive, Electrical, Consumer Goods, and Industrial applications.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Explore Grades</a>
+            <a class="button secondary" href="assets/Mirai Global catalouge (1).pdf" download>Catalogue</a>
+             <a class="button secondary" href="#contact" download>Get a Free Sample</a>
+          </div>
+        </div>
 
-          <!-- Our Mission and Our Vision -->
-          <section id="mission-vision" class="about-section-modern py-5">
-            <div class="container">
-              <div class="row align-items-center mb-5">
-                <div class="col-lg-6">
-                  <div class="section-badge mb-3">
-                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">Our Mission and Our Vision</span>
-                  </div>
-                  <h2 class="display-5 fw-bold mb-4">Our Mission</h2>
-                  <p class="lead text-muted mb-4">Our mission at <strong>Mirai Global Polymers Pvt. Ltd.</strong> is to manufacture high-quality polymer compounds that meet the performance and application needs of our customers. We focus on using advanced compounding processes, strict quality control, and technical expertise to deliver reliable, consistent, and customized polymer solutions. We aim to build strong customer relationships while following safe, sustainable, and responsible manufacturing practices.</p>
+        <div class="hero-panel">
+          <img class="hero-product" src="assets/site-images/polymer-custom-colour.png" alt="Generated colored polymer compound pellets">
+          <div class="hero-badge">
+            <strong>20,000 sq. ft.</strong>
+            <span>organized compounding facility</span>
+          </div>
+        </div>
+      </section>
 
-                  <h2 class="display-5 fw-bold mb-4">Our Vision</h2>
-                  <p class="lead text-muted mb-4">Our Vision is to become a trusted and leading polymer compounding company, known for quality, innovation, and customer satisfaction. We strive to continuously improve our products and processes, adopt sustainable practices, and support industries with future-ready polymer materials that contribute to growth, efficiency, and environmental responsibility.</p>
-                </div>
-                <div class="col-lg-6">
-                  <div class="about-image-wrapper rounded-4">
-                    <img class="rounded-4" src="compa.png" alt="">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+      <section class="proof-strip" aria-label="Company highlights">
+        <article>
+          <strong>PA6, PA66, PBT, ABS, PC, PP ,etc</strong>
+          <span>Major Engineering Polymer Families</span>
+        </article>
+        <article>
+          <strong>GF10% - GF50%</strong>
+          <span>Glass Fiber Reinforced Grades</span>
+        </article>
+        <article>
+          <strong>Twin screw extrusion</strong>
+          <span>Consistent Compounding Output</span>
+        </article>
+        <article>
+          <strong>Application-led R&D</strong>
+          <span>Sample to Production Support</span>
+        </article>
+      </section>
 
-          <!-- Note from Director -->
-          <section id="director" class="py-5">
-            <div class="container">
-              <div class="row align-items-center">
-                <div class="col-lg-7">
-                  <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3">NOTE FROM DIRECTOR</span>
-                  <h2 class="display-6 fw-bold mb-4">A Message from the Director</h2>
-                  <p class="text-muted mb-3">I hope this message finds you well and thriving in your endeavors. Welcome to the family of MIRAI GLOBAL POLYMERS a dynamic and forward-thinking organization committed to excellence and innovation.</p>
-                  <p class="text-muted mb-3">At Mirai Global Polymers, our journey started with a clear dream - to build a company that people can trust and feel proud to work with. From the beginning, our focus has been on honesty, quality, and long-term relationships. What we have achieved so far is possible only because of the support of our customers, partners, and our dedicated team.</p>
-                  <p class="text-muted mb-3">We believe polymers are not just materials; they are a part of everyday life. That is why we work carefully and responsibly to create products that are reliable, safe, and useful. Innovation, continuous learning, and respect for the environment guide every decision we make.</p>
-                  <p class="text-muted mb-0">As we move ahead, our goal is to grow together with our customers and contribute positively to society. I sincerely thank everyone who has been part of our journey. Together, we will continue to build a stronger, better, and more sustainable future.</p>
-                </div>
-                <div class="col-lg-5 mt-4 mt-lg-0">
-                  <div class="feature-card h-100">
-                    <div class="feature-icon mb-3">
-                      <i class="bi bi-person-badge fs-1 text-primary"></i>
-                    </div>
-                    <h4 class="h5 fw-bold mb-2">Mr. Khazan Singh</h4>
-                    <p class="text-muted mb-0">Director - Marketing</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+      <section class="section about" id="about">
+        <div class="section-title">
+          <p class="eyebrow">About Mirai</p>
+          <h2>Built For Customers Who Need Dependable Polymer Performance, Not Guesswork.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-media">
+            <img src="assets/site-images/ChatGPT Image Aug 4, 2026, 05_51_07 PM.png" alt="Mirai Global Polymers manufacturing facility">
+          </div>
+          <div class="about-content">
+              <p>
+<p>
+<strong>Mirai Global Polymers Pvt. Ltd.</strong> is a leading manufacturer of
+<strong>high-performance engineering polymer compounds</strong>, delivering
+innovative material solutions for the evolving needs of modern industries.
+Backed by <strong>15+ years of industry expertise</strong>, we combine advanced
+technology, engineering excellence, and deep material knowledge to create
+polymer compounds that consistently exceed customer expectations.
+</p>
 
-          <!-- SERVICES -->
-          <section id="services" class="services-modern py-5 bg-light">
-            <div class="container">
-              <div class="text-center mb-5">
-                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3">OUR SERVICES</span>
-                <h2 class="display-5 fw-bold mb-3">Industries We Serve</h2>
-                <p class="lead text-muted mx-auto" style="max-width: 700px;">Our materials power critical applications across automotive, electrical, medical, and consumer sectors.</p>
-              </div>
-              <div class="row g-4">
-                <div class="col-lg-4 col-md-6">
-                  <div class="service-card h-100">
-                    <div class="service-card-inner">
-                      <div class="service-icon-wrapper mb-4">
-                        <div class="service-icon bg-primary bg-opacity-10">
-                          <i class="bi bi-flask fs-1 text-primary"></i>
-                        </div>
-                      </div>
-                      <h4 class="h5 fw-bold mb-3">Core Industries</h4>
-                      <ul class="list-unstyled text-muted mb-0">
-                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Automotive</li>
-                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Electrical</li>
-                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Medical</li>
-                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Electronics and Home Appliances</li>
-                        <li class="mb-0"><i class="bi bi-check-circle-fill text-success me-2"></i>Furniture and Household Products</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="service-card h-100">
-                    <div class="service-card-inner">
-                      <div class="service-icon-wrapper mb-4">
-                        <div class="service-icon bg-success bg-opacity-10">
-                          <i class="bi bi-gear-wide-connected fs-1 text-success"></i>
-                        </div>
-                      </div>
-                      <h4 class="h5 fw-bold mb-3">Quality Testing Facilities</h4>
-                      <p class="text-muted mb-0">We validate material consistency with Melt Flow Index, tensile and structural strength, impact resistance (Izod/Charpy), density, moisture, ash content, and color consistency checks.</p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="service-card h-100">
-                    <div class="service-card-inner">
-                      <div class="service-icon-wrapper mb-4">
-                        <div class="service-icon bg-warning bg-opacity-10">
-                          <i class="bi bi-palette-fill fs-1 text-warning"></i>
-                        </div>
-                      </div>
-                      <h4 class="h5 fw-bold mb-3">Manufacturing Facility</h4>
-                      <p class="text-muted mb-0">Our 20,000 sq. ft. plant uses twin screw extrusion technology to deliver uniform, high-quality polymer compounds, supported by a dedicated 1,800 sq. ft. office and technical facility.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+<p>
+Our advanced <strong>Research & Development (R&D)</strong> capabilities and
+<strong>state-of-the-art manufacturing facility</strong> enable us to develop
+<strong>customized engineering compounds</strong> with superior mechanical,
+thermal, electrical, and aesthetic properties. Every solution is designed to
+deliver consistent quality, reliable processing, and outstanding performance
+for demanding industrial applications.
+</p>
 
-          <!-- Quality Testing Facilities -->
-          <section id="quality" class="py-5">
-            <div class="container">
-              <div class="text-center mb-5">
-                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3">OUR QUALITY TESTING FACILITIES</span>
-                <h2 class="display-5 fw-bold">Built for Consistency and Reliability</h2>
-              </div>
-              <div class="row g-4">
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Melt Flow Index Machine</h4>
-                    <p class="text-muted mb-0">Purpose: flow behavior of polymer, process consistency, injection and extrusion suitability. Function: ensuring flow consistency.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Universal Testing Machine</h4>
-                    <p class="text-muted mb-0">Purpose: tensile strength analysis, elongation and yield testing, quality verification of materials. Function: ensuring tensile and structural strength.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Izod / Charpy Impact Testing</h4>
-                    <p class="text-muted mb-0">Purpose: measure impact strength, evaluate material toughness and durability, determine resistance to sudden shock or impact.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Hydrostatic Density Tester</h4>
-                    <p class="text-muted mb-0">Purpose: measure polymer density and verify material composition. Function: ensuring consistency and quality.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Color Spectrophotometer</h4>
-                    <p class="text-muted mb-0">Purpose: check color accuracy and consistency. Function: measures and compares color values with standard samples.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Moisture Analyzer</h4>
-                    <p class="text-muted mb-0">Purpose: measure moisture content. Function: preventing processing defects and ensuring proper dryness of polymer.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Ash Content Tester</h4>
-                    <p class="text-muted mb-0">Purpose: determine ash content and evaluate filler and inorganic content. Function: burns material at high temperature to measure residue (ash percent).</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Notch Cutter</h4>
-                    <p class="text-muted mb-0">Purpose: prepare standard notched specimens for impact testing. Function: cuts precise V or U notches for repeatable results.</p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="feature-card h-100">
-                    <h4 class="h6 fw-bold mb-2">Moulding Machine</h4>
-                    <p class="text-muted mb-0">Purpose: prepare standard dumbbell specimens for tensile testing and notched specimens for impact testing. Function: forms standard polymer test specimens.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+<p>
+We proudly serve industries including
+<strong>Automotive</strong>,
+<strong>Electrical & Electronics</strong>,
+<strong>Consumer Goods</strong>,
+<strong>Healthcare</strong>,
+<strong>Household Appliances</strong>, and
+<strong>Industrial Manufacturing</strong>, providing materials engineered to
+meet precise application requirements.
+</p>
 
-          <!-- How We Work -->
-          <section id="how-we-work" class="py-5 bg-light">
-            <div class="container">
-              <div class="text-center mb-5">
-                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3">HOW WE WORK</span>
-                <h2 class="display-5 fw-bold">A Clear, Collaborative Process</h2>
-              </div>
-              <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="feature-card h-100"><h4 class="h6 fw-bold mb-2">01. Understanding Customer Requirements</h4><p class="text-muted mb-0">We start by mapping application needs and performance targets.</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="feature-card h-100"><h4 class="h6 fw-bold mb-2">02. R&amp;D with the Best Brains</h4><p class="text-muted mb-0">Our technical team designs the right formulation for your use case.</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="feature-card h-100"><h4 class="h6 fw-bold mb-2">03. Sample Development</h4><p class="text-muted mb-0">We develop samples aligned to your specification.</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="feature-card h-100"><h4 class="h6 fw-bold mb-2">04. Trials at Customer End</h4><p class="text-muted mb-0">You validate performance in your production environment.</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="feature-card h-100"><h4 class="h6 fw-bold mb-2">05. Final Approval After Critical Tests</h4><p class="text-muted mb-0">We finalize based on critical test results and feedback.</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="feature-card h-100"><h4 class="h6 fw-bold mb-2">06. Freezing the Final Sample</h4><p class="text-muted mb-0">We lock the approved formulation for production consistency.</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="feature-card h-100"><h4 class="h6 fw-bold mb-2">07. Start Mass Production</h4><p class="text-muted mb-0">We scale with quality control and reliable supply.</p></div></div>
-              </div>
-            </div>
-          </section>
+<p>
+At <strong>Mirai Global Polymers</strong>, quality is built into every stage of
+our manufacturing process—from raw material selection and formulation
+development to compounding, testing, and final inspection. Our commitment to
+<strong>innovation, sustainability, and customer satisfaction</strong> ensures
+every product delivers long-term value and dependable performance.
+</p>
 
-          <!-- Manufacturing Facility -->
-          <section id="manufacturing" class="py-5">
-            <div class="container">
-              <div class="row align-items-center">
-                <div class="col-lg-6">
-                  <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3">OUR MANUFACTURING FACILITY</span>
-                  <h2 class="display-5 fw-bold mb-4">Designed for Quality and Scale</h2>
-                  <p class="text-muted mb-3">Mirai Global Polymers Pvt. Ltd. has a well organized manufacturing facility spread over 20,000 sq. ft. area for polymer compounding. Our plant is equipped with a twin screw extruder, which helps us produce high-quality and uniform polymer compounds.</p>
-                  <p class="text-muted mb-0">We also have a 1,800 sq. ft. office area that supports our engineering, quality, and administrative teams. Our facility is designed to ensure smooth operations, consistent quality, and timely delivery while following safe and responsible manufacturing practices.</p>
-                </div>
-                <div class="col-lg-6 mt-4 mt-lg-0">
-                  <img src="company.png" alt="Manufacturing Facility" class="img-fluid rounded-4 shadow-lg">
-                </div>
-              </div>
-            </div>
-          </section>
-
-            <!-- Glimpse of Our Company -->
-        <section class="glimpse-modern py-5">
-          <div class="container">
-            <div class="text-center mb-5">
-              <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3">COMPANY SNAPSHOT</span>
-              <h2 class="display-5 fw-bold">Our Foundation & Strength</h2>
-            </div>
-            <div class="stats-container">
-              <div class="row g-4">
-                <div class="col-lg-4 col-md-6">
-                  <div class="stat-card">
-                    <div class="stat-icon mb-3">
-                      <i class="bi bi-building fs-1 text-primary"></i>
-                    </div>
-                    <h3 class="h2 fw-bold text-primary mb-2">2025</h3>
-                    <h6 class="text-uppercase text-muted small mb-0">Year Established</h6>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="stat-card">
-                    <div class="stat-icon mb-3">
-                      <i class="bi bi-people-fill fs-1 text-success"></i>
-                    </div>
-                    <h3 class="h2 fw-bold text-success mb-2">100-150</h3>
-                    <h6 class="text-uppercase text-muted small mb-0">Employees</h6>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="stat-card">
-                    <div class="stat-icon mb-3">
-                      <i class="bi bi-person-badge fs-1 text-info"></i>
-                    </div>
-                    <h5 class="fw-bold mb-2">Mr. Khazan Singh</h5>
-                    <h6 class="text-uppercase text-muted small mb-0">Director–Marketing</h6>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="stat-card">
-                    <div class="stat-icon mb-3">
-                      <i class="bi bi-briefcase-fill fs-1 text-warning"></i>
-                    </div>
-                    <h6 class="fw-bold mb-2">Manufacturer, Exporter & Supplier</h6>
-                    <h6 class="text-uppercase text-muted small mb-0">Nature of Business</h6>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="stat-card">
-                    <div class="stat-icon mb-3">
-                      <i class="bi bi-file-earmark-text fs-1 text-danger"></i>
-                    </div>
-                    <h6 class="fw-bold mb-2">07AAKCP9804E1Z9</h6>
-                    <h6 class="text-uppercase text-muted small mb-0">GST Number</h6>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                  <div class="stat-card highlight-card">
-                    <div class="stat-icon mb-3">
-                      <i class="bi bi-award-fill fs-1 text-white"></i>
-                    </div>
-                    <h5 class="fw-bold text-white mb-2">ISO Certified</h5>
-                    <h6 class="text-uppercase text-white-50 small mb-0">Quality Assured</h6>
-                  </div>
-                </div>
-              </div>
+<p>
+Driven by continuous innovation and responsible manufacturing, we are building
+the next generation of polymer solutions that empower industries while
+contributing to a more sustainable future. At Mirai, we don't just manufacture
+polymer compounds—we engineer materials that drive progress.
+</p>
+              
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
+     
 
-          <!-- PORTFOLIO -->
-          <section id="portfolio" class="portfolio-modern py-5 bg-light">
-            <div class="container">
-              <div class="d-flex justify-content-between align-items-center mb-5">
-                <div>
-                  <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3 d-inline-block">OUR PRODUCTS</span>
-                  <h2 class="display-5 fw-bold mb-0">Premium Recycled Compounds</h2>
-                  <p class="text-muted mt-2">High-performance materials for diverse applications</p>
-                </div>
-                <a href="products.html" class="btn btn-primary btn-lg d-none d-md-inline-flex align-items-center">
-                  <span>View All Products</span>
-                  <i class="bi bi-arrow-right ms-2"></i>
-                </a>
-              </div>
+      <section class="section products" id="products">
+        <div class="section-title product-heading">
+          <div>
+            <p class="eyebrow">Products we offer</p>
+            <h2>Explore Mirai's Engineering Polymer Compound Range.</h2>
+          </div>
+          
+        </div>
 
-              <div class="row g-4">
-                <div class="col-lg-4 col-md-6">
-                  <div class="product-card h-100">
-                    <div class="product-image-wrapper">
-                      <img src="assets/img/polypropylene.png" alt="Polypropylene" class="product-image">
-                      <div class="product-badge">
-                        <span class="badge bg-primary">PP</span>
-                      </div>
-                    </div>
-                    <div class="product-content">
-                      <div class="d-flex justify-content-between align-items-start mb-2">
-                        <h4 class="h5 fw-bold mb-0">Polypropylene</h4>
-                        <span class="text-muted small">Multiple Grades</span>
-                      </div>
-                      <p class="text-muted mb-3">PP Talc-Filled, Glass-Filled, FR, and UV-Stabilized grades for automotive, electronics, packaging, and industrial applications.</p>
-                      <div class="product-features mb-3">
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> Density: 0.85-0.92</span>
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> MP: 160-170°C</span>
-                      </div>
-                      <div class="d-flex gap-2">
-                        <a href="product-polypropylene.html" class="btn btn-primary flex-grow-1">View Details</a>
-                        <a href="index.html#contact" class="btn btn-outline-secondary"><i class="bi bi-envelope"></i></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+        <div class="product-toolbar" role="search">
+          <input id="productSearch" type="search" placeholder="Search grade, material, or requirement" aria-label="Search products">
+          <div class="tabs" role="tablist" aria-label="Product filters">
+            <button class="tab active" type="button" data-filter="all">All</button>
+            <button class="tab" type="button" data-filter="polyamide">Polyamide</button>
+            <button class="tab" type="button" data-filter="pbt">PBT</button>
+            <button class="tab" type="button" data-filter="abs">ABS</button>
+            <button class="tab" type="button" data-filter="pc">PC</button>
+            <button class="tab" type="button" data-filter="pp">PP</button>
+            <button class="tab" type="button" data-filter="custom">Custom</button>
+          </div>
+        </div>
 
-                <div class="col-lg-4 col-md-6">
-                  <div class="product-card h-100">
-                    <div class="product-image-wrapper">
-                      <img src="assets/img/abs.png" alt="ABS" class="product-image">
-                      <div class="product-badge">
-                        <span class="badge bg-success">ABS</span>
-                      </div>
-                    </div>
-                    <div class="product-content">
-                      <div class="d-flex justify-content-between align-items-start mb-2">
-                        <h4 class="h5 fw-bold mb-0">ABS</h4>
-                        <span class="text-muted small">5 Grades</span>
-                      </div>
-                      <p class="text-muted mb-3">High Impact, General Purpose, Heat Retardant, Flame Resistant, and Glass-Filled ABS for electronics, appliances, and automotive interiors.</p>
-                      <div class="product-features mb-3">
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> Density: 1.01-1.08</span>
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> MP: 220-240°C</span>
-                      </div>
-                      <div class="d-flex gap-2">
-                        <a href="product-abs.html" class="btn btn-primary flex-grow-1">View Details</a>
-                        <a href="index.html#contact" class="btn btn-outline-secondary"><i class="bi bi-envelope"></i></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6">
-                  <div class="product-card h-100">
-                    <div class="product-image-wrapper">
-                      <img src="assets/img/poly-carbonate.png" alt="Poly Carbonate" class="product-image">
-                      <div class="product-badge">
-                        <span class="badge bg-info">PC</span>
-                      </div>
-                    </div>
-                    <div class="product-content">
-                      <div class="d-flex justify-content-between align-items-start mb-2">
-                        <h4 class="h5 fw-bold mb-0">Poly Carbonate</h4>
-                        <span class="text-muted small">4 Blends</span>
-                      </div>
-                      <p class="text-muted mb-3">PC+ABS, PC+PBT, PC FR, and Optical Grade blends for optical lenses, lighting, medical devices, and automotive glazing.</p>
-                      <div class="product-features mb-3">
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> Density: 1.15-1.25</span>
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> LT: 85-92%</span>
-                      </div>
-                      <div class="d-flex gap-2">
-                        <a href="product-poly-carbonate.html" class="btn btn-primary flex-grow-1">View Details</a>
-                        <a href="index.html#contact" class="btn btn-outline-secondary"><i class="bi bi-envelope"></i></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6">
-                  <div class="product-card h-100">
-                    <div class="product-image-wrapper">
-                      <img src="assets/img/san.png" alt="SAN" class="product-image">
-                      <div class="product-badge">
-                        <span class="badge bg-warning">SAN</span>
-                      </div>
-                    </div>
-                    <div class="product-content">
-                      <div class="d-flex justify-content-between align-items-start mb-2">
-                        <h4 class="h5 fw-bold mb-0">SAN</h4>
-                        <span class="text-muted small">Specialty Resin</span>
-                      </div>
-                      <p class="text-muted mb-3">Glass Filled, Flame Retardant, Optical Grade, and General Purpose SAN for food contact, transparent containers, and display applications.</p>
-                      <div class="product-features mb-3">
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> Density: 1.05-1.10</span>
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> LT: 88-92%</span>
-                      </div>
-                      <div class="d-flex gap-2">
-                        <a href="product-san.html" class="btn btn-primary flex-grow-1">View Details</a>
-                        <a href="index.html#contact" class="btn btn-outline-secondary"><i class="bi bi-envelope"></i></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6">
-                  <div class="product-card h-100">
-                    <div class="product-image-wrapper">
-                      <img src="assets/img/pbt.png" alt="PBT" class="product-image">
-                      <div class="product-badge">
-                        <span class="badge bg-danger">PBT</span>
-                      </div>
-                    </div>
-                    <div class="product-content">
-                      <div class="d-flex justify-content-between align-items-start mb-2">
-                        <h4 class="h5 fw-bold mb-0">PBT</h4>
-                        <span class="text-muted small">5 Variants</span>
-                      </div>
-                      <p class="text-muted mb-3">General Purpose, Glass Filled, Flame Retardant, Impact Modified, and PBT+PC for electrical components, automotive, and industrial equipment.</p>
-                      <div class="product-features mb-3">
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> Density: 1.30-1.35</span>
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> MP: 220-240°C</span>
-                      </div>
-                      <div class="d-flex gap-2">
-                        <a href="product-pbt.html" class="btn btn-primary flex-grow-1">View Details</a>
-                        <a href="index.html#contact" class="btn btn-outline-secondary"><i class="bi bi-envelope"></i></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6">
-                  <div class="product-card h-100">
-                    <div class="product-image-wrapper">
-                      <img src="assets/img/polyamide.png" alt="Polyamide" class="product-image">
-                      <div class="product-badge">
-                        <span class="badge bg-secondary">PA</span>
-                      </div>
-                    </div>
-                    <div class="product-content">
-                      <div class="d-flex justify-content-between align-items-start mb-2">
-                        <h4 class="h5 fw-bold mb-0">Polyamide</h4>
-                        <span class="text-muted small">Engineering Grade</span>
-                      </div>
-                      <p class="text-muted mb-3">PA6, PA 6,6, Glass Fiber (GF10%-50%), and PA6/6,6 for mechanical components, engine parts, and bearing systems.</p>
-                      <div class="product-features mb-3">
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> Density: 1.10-1.45</span>
-                        <span class="feature-tag"><i class="bi bi-check-circle-fill text-success me-1"></i> MP: 220-260°C</span>
-                      </div>
-                      <div class="d-flex gap-2">
-                        <a href="product-polyamide.html" class="btn btn-primary flex-grow-1">View Details</a>
-                        <a href="index.html#contact" class="btn btn-outline-secondary"><i class="bi bi-envelope"></i></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="text-center mt-4 d-md-none">
-                <a href="products.html" class="btn btn-primary btn-lg">
-                  <span>View All Products</span>
-                  <i class="bi bi-arrow-right ms-2"></i>
-                </a>
-              </div>
+        <div class="product-grid" data-product-grid>
+          <a class="product-card" href="product-detail.html?product=nylon-pa6" data-category="polyamide" data-keywords="nylon pa 6 pa6 polyamide engineering plastic">
+            <img src="assets/site-images/polymer-nylon-natural.png" alt="Generated nylon PA6 polymer pellets">
+            <div>
+              <span>Polyamide</span>
+              <h3>Nylon PA 6</h3>
+              <p>Balanced strength, toughness, and processability for engineering parts.</p>
             </div>
-          </section>
-
-          <!-- CONTACT -->
-          <section id="contact" class="contact-modern py-5">
-            <div class="container">
-              <div class="text-center mb-5">
-                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3">GET IN TOUCH</span>
-                <h2 class="display-5 fw-bold mb-3">Let's Discuss Your Requirements</h2>
-                <p class="lead text-muted mx-auto" style="max-width: 700px;">Share your project details with us and our expert team will provide customized solutions within 24 hours.</p>
-              </div>
-              <div class="row g-4">
-                <div class="col-lg-7">
-                  <div class="contact-form-card">
-                    <form id="contactForm" class="needs-validation" novalidate>
-                      <div class="row g-3">
-                        <div class="col-md-6">
-                          <label for="fullName" class="form-label fw-semibold">Full Name <span class="text-danger">*</span></label>
-                          <input type="text" class="form-control form-control-lg" id="fullName" name="Full Name" placeholder="John Doe" required>
-                        </div>
-                        <div class="col-md-6">
-                          <label for="company" class="form-label fw-semibold">Company <span class="text-danger">*</span></label>
-                          <input type="text" class="form-control form-control-lg" id="company" name="Company" placeholder="Your Company" required>
-                        </div>
-                        <div class="col-md-6">
-                          <label for="email" class="form-label fw-semibold">Email <span class="text-danger">*</span></label>
-                          <input type="email" class="form-control form-control-lg" id="email" name="Email" placeholder="john@company.com" required>
-                        </div>
-                        <div class="col-md-6">
-                          <label for="phone" class="form-label fw-semibold">Phone Number <span class="text-danger">*</span></label>
-                          <input type="tel" class="form-control form-control-lg" id="phone" name="Phone" placeholder="+91 XXXXX XXXXX" required>
-                        </div>
-                        <div class="col-12">
-                          <label for="message" class="form-label fw-semibold">Message / Requirements <span class="text-danger">*</span></label>
-                          <textarea class="form-control" id="message" name="Message" rows="5" placeholder="Tell us about your material requirements, application, and expected volumes..." required></textarea>
-                        </div>
-                        <div class="col-12">
-                          <div class="d-flex gap-3 flex-wrap">
-                            <button type="submit" id="submitBtn" class="btn btn-primary btn-lg px-4">
-                              <i class="bi bi-send me-2"></i>Submit Enquiry
-                            </button>
-                            <button type="button" class="btn btn-outline-primary btn-lg px-4">
-                              <i class="bi bi-box-seam me-2"></i>Request Sample
-                            </button>
-                          </div>
-                        </div>
-                      </div>
-                    </form>
-                  </div>
-                </div>
-                <aside class="col-lg-5">
-                  <div class="contact-info-card h-100">
-                    <div class="mb-4">
-                      <h4 class="h5 fw-bold mb-3"><i class="bi bi-geo-alt-fill text-primary me-2"></i>Head Office</h4>
-                      <p class="text-muted mb-0">Suncity Industrial Park Sector-M12 , IMT Manesar Gurugram-122052 (Haryana) -India</p>
-                    </div>
-                    <div class="mb-4">
-                      <h4 class="h5 fw-bold mb-3"><i class="bi bi-telephone-fill text-primary me-2"></i>Contact Details</h4>
-                      <p class="mb-2"><strong>Phone:</strong> <a href="tel:+919990353535" class="text-decoration-none">+91 9990353535</a></p>
-                      <p class="mb-2"><strong>Phone:</strong> <a href="tel:+917056777888" class="text-decoration-none">+91 7056777888</a></p>
-                      <p class="mb-2"><strong>Email:</strong> <a href="mailto:sales@miraiglobalpolymers.com" class="text-decoration-none">sales@miraiglobalpolymers.com</a></p>
-                      <p class="mb-2"><strong>Email:</strong> <a href="mailto:info@miraiglobalpolymers.com" class="text-decoration-none">info@miraiglobalpolymers.com</a></p>
-                      <p class="mb-0"><strong>Web:</strong> <a href="https://www.miraiglobalpolymers.com" class="text-decoration-none">www.miraiglobalpolymers.com</a></p>
-                    </div>
-                    <!-- <div class="mb-4">
-                      <h4 class="h5 fw-bold mb-3"><i class="bi bi-clock-fill text-primary me-2"></i>Business Hours</h4>
-                      <p class="mb-1"><strong>Mon - Fri:</strong> 9:00 AM - 6:00 PM</p>
-                      <p class="mb-0"><strong>Sat:</strong> 9:00 AM - 2:00 PM</p>
-                    </div> -->
-                    <div class="map-container">
-                      <iframe src="https://maps.app.goo.gl/U3MWd2P6H7ofXsKd8" class="w-100 rounded-3" height="200" style="border:0;" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                  </div>
-                </aside>
-              </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=nylon-pa66" data-category="polyamide" data-keywords="nylon pa 66 pa66 high strength heat resistance">
+            <img src="assets/site-images/polymer-nylon-natural.png" alt="Generated nylon PA66 polymer pellets">
+            <div>
+              <span>Polyamide</span>
+              <h3>Nylon PA 6,6</h3>
+              <p>High strength and heat resistance for demanding industrial components.</p>
             </div>
-          </section>
-
-          <!-- FOOTER -->
-          <footer class="site-footer">
-            <div class="footer-inner">
-              <div class="footer-brand">
-                <a href="index.html"><img src="logo.png" alt="Mirai Global Polymers"></a>
-                <p class="small muted">Materials engineering partner for customised thermoplastic compounds.</p>
-                <div class="socials">
-                  <a href="#" aria-label="LinkedIn" title="LinkedIn">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h4v16H4zM6 2a2 2 0 100 4 2 2 0 000-4zM10 9h4v2.2c.6-1 2.2-1.2 3.2-1.2 3.2 0 3.6 2.2 3.6 5v6h-4v-5.4c0-1.3 0-3-1.8-3s-2 1.4-2 2.9V22h-4V9z" fill="currentColor"/></svg>
-                  </a>
-                  <a href="#" aria-label="Twitter" title="Twitter">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 7.5c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.5-1.8-.7.4-1.5.7-2.3.9C17 6 16 5.5 15 5.5c-1.9 0-3.2 1.8-2.8 3.6-2.3-.1-4.4-1.2-5.8-2.9-.8 1.3-.4 3 1 3.8-.5 0-1-.1-1.5-.4 0 1.4 1 2.6 2.5 2.9-.5.1-1 .1-1.5 0 .4 1.4 1.8 2.4 3.4 2.4C8.5 18 6 18.8 3.8 18c2 1.2 4.4 1.9 6.9 1.9 8.2 0 12.7-6.8 12.7-12.7v-.6c.8-.6 1.5-1.3 2-2.2-.7.3-1.5.5-2.3.6z" fill="currentColor"/></svg>
-                  </a>
-                  <a href="#" aria-label="Facebook" title="Facebook">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 2H2v20h11v-7h-3v-3h3v-2.2C13 6 15 4 18 4c1 0 2 0 2 .1V7h-1c-1 0-1 .6-1 1.2V11h3l-1 3h-2v7h4V2z" fill="currentColor"/></svg>
-                  </a>
-                </div>
-              </div>
-
-              <div>
-                <div class="footer-links">
-                  <div class="link-column">
-                    <h6>Products</h6>
-                    <ul class="list-unstyled small">
-                      <li><a href="products.html">Grades</a></li>
-                      <li><a href="#portfolio">Selected</a></li>
-                      <li><a href="products.html">All Families</a></li>
-                    </ul>
-                  </div>
-                  <div class="link-column">
-                    <h6>Company</h6>
-                    <ul class="list-unstyled small">
-                      <li><a href="#about">About</a></li>
-                      <li><a href="#contact">Contact</a></li>
-                      <li><a href="#">Careers</a></li>
-                    </ul>
-                  </div>
-                  <div class="link-column">
-                    <h6>Support</h6>
-                    <ul class="list-unstyled small">
-                      <li><a href="#">Datasheets</a></li>
-                      <li><a href="#">Quality</a></li>
-                      <li><a href="#">Shipping</a></li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pa-gf" data-category="polyamide" data-keywords="pa6 pa66 glass fiber gf10 gf20 gf30 gf40 gf50 reinforced">
+            <img src="assets/site-images/polymer-glass-filled.png" alt="Generated glass filled polyamide pellets">
+            <div>
+              <span>Polyamide</span>
+              <h3>PA Glass Fiber Grades</h3>
+              <p>GF10% to GF50% reinforced grades for stiffness and dimensional stability.</p>
             </div>
-
-            <div class="footer-bottom">
-              <div class="muted">© 2025 Mirai Global — All rights reserved</div>
-              <div class="muted">Designed for modern B2B manufacturers</div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pbt-general" data-category="pbt" data-keywords="pbt general purpose engineering compound">
+            <img src="assets/site-images/polymer-pbt-natural.png" alt="Generated PBT polymer pellets">
+            <div>
+              <span>PBT</span>
+              <h3>PBT General Purpose</h3>
+              <p>Reliable general-purpose PBT compounds for electrical and molded parts.</p>
             </div>
-          </footer>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pbt-glass-filled" data-category="pbt" data-keywords="pbt glass filled reinforced electrical dimensional stability">
+            <img src="assets/site-images/polymer-glass-filled.png" alt="Generated glass filled PBT pellets">
+            <div>
+              <span>PBT</span>
+              <h3>PBT Glass Filled</h3>
+              <p>Glass-filled PBT for stiffness, strength, and stable electrical parts.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pbt-fr" data-category="pbt" data-keywords="pbt flame retardant fr electrical safety">
+            <img src="assets/site-images/polymer-fr-black.png" alt="Generated flame retardant PBT pellets">
+            <div>
+              <span>PBT</span>
+              <h3>PBT Flame Retardant</h3>
+              <p>FR PBT compounds designed for safer electrical and electronics applications.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pbt-impact" data-category="pbt" data-keywords="pbt impact modified toughness">
+            <img src="assets/site-images/polymer-abs-impact.png" alt="Generated impact modified PBT pellets">
+            <div>
+              <span>PBT</span>
+              <h3>PBT Impact Modified</h3>
+              <p>Impact-modified grades for tougher molded components.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pbt-pc" data-category="pbt" data-keywords="pbt pc blend dimensional heat impact">
+            <img src="assets/site-images/polymer-pc-blend.png" alt="Generated PBT PC blend pellets">
+            <div>
+              <span>PBT</span>
+              <h3>PBT + PC</h3>
+              <p>Blend compounds for balanced heat, toughness, and dimensional properties.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=abs-high-impact" data-category="abs" data-keywords="abs high impact toughness automotive appliance">
+            <img src="assets/site-images/polymer-abs-impact.png" alt="Generated ABS high impact pellets">
+            <div>
+              <span>ABS</span>
+              <h3>ABS High Impact</h3>
+              <p>High-impact ABS for durable housings, appliance parts, and automotive trims.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=abs-general" data-category="abs" data-keywords="abs general purpose moulding">
+            <img src="assets/site-images/abs.png" alt="Generated ABS general purpose pellets">
+            <div>
+              <span>ABS</span>
+              <h3>ABS General Purpose</h3>
+              <p>General-purpose ABS for clean molding, finish, and everyday components.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=abs-heat-retardant" data-category="abs" data-keywords="abs heat retardant high temperature">
+            <img src="assets/site-images/polymer-fr-black.png" alt="Generated ABS heat retardant pellets">
+            <div>
+              <span>ABS</span>
+              <h3>ABS Heat Retardant</h3>
+              <p>Heat-retardant ABS for applications exposed to elevated temperatures.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=abs-flame-resistant" data-category="abs" data-keywords="abs flame resistant fr safety">
+            <img src="assets/site-images/polymer-fr-black.png" alt="Generated ABS flame resistant pellets">
+            <div>
+              <span>ABS</span>
+              <h3>ABS Flame Resistant</h3>
+              <p>Flame-resistant ABS for parts needing improved ignition resistance.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=abs-glass-filled" data-category="abs" data-keywords="abs glass filled reinforced stiffness">
+            <img src="assets/site-images/polymer-glass-filled.png" alt="Generated ABS glass filled pellets">
+            <div>
+              <span>ABS</span>
+              <h3>ABS Glass-Filled</h3>
+              <p>Glass-filled ABS for higher stiffness and structural performance.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pc-abs" data-category="pc" data-keywords="pc abs blend polycarbonate impact heat">
+            <img src="assets/site-images/polymer-pc-blend.png" alt="Generated PC ABS blend pellets">
+            <div>
+              <span>Polycarbonate</span>
+              <h3>PC + ABS</h3>
+              <p>PC/ABS blend for strong impact performance and quality surface finish.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pc-pbt" data-category="pc" data-keywords="pc pbt blend chemical heat">
+            <img src="assets/site-images/polymer-pc-blend.png" alt="Generated PC PBT blend pellets">
+            <div>
+              <span>Polycarbonate</span>
+              <h3>PC + PBT</h3>
+              <p>PC/PBT blend for balanced toughness, heat resistance, and dimensional control.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pc-fr" data-category="pc" data-keywords="pc fr flame retardant polycarbonate">
+            <img src="assets/site-images/polymer-fr-black.png" alt="Generated PC FR pellets">
+            <div>
+              <span>Polycarbonate</span>
+              <h3>PC FR</h3>
+              <p>Flame-retardant polycarbonate for electrical and safety-focused parts.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=san" data-category="pc" data-keywords="san transparent rigid polymer">
+            <img src="assets/site-images/polymer-pc-blend.png" alt="Generated SAN polymer pellets">
+            <div>
+              <span>Polycarbonate</span>
+              <h3>SAN</h3>
+              <p>SAN compounds for rigidity, clarity-focused applications, and clean molding.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pc-glass-filled" data-category="pc" data-keywords="pc glass filled reinforced polycarbonate">
+            <img src="assets/site-images/polymer-glass-filled.png" alt="Generated PC glass filled pellets">
+            <div>
+              <span>Polycarbonate</span>
+              <h3>PC Glass Filled</h3>
+              <p>Reinforced PC compounds for strength and dimensional stability.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pc-flame-retardant" data-category="pc" data-keywords="pc flame retardant fr">
+            <img src="assets/site-images/polymer-fr-black.png" alt="Generated PC flame retardant pellets">
+            <div>
+              <span>Polycarbonate</span>
+              <h3>PC Flame Retardant</h3>
+              <p>FR polycarbonate solutions for electrical and electronics components.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pp-talc-filled" data-category="pp" data-keywords="polypropylene pp talc filled stiffness automotive">
+            <img src="assets/site-images/polymer-pp-teal.png" alt="Generated PP talc filled pellets">
+            <div>
+              <span>Polypropylene</span>
+              <h3>PP Talc-Filled</h3>
+              <p>Talc-filled PP for stiffness, controlled shrinkage, and cost-effective parts.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pp-glass-filled" data-category="pp" data-keywords="polypropylene pp glass filled reinforced">
+            <img src="assets/site-images/polymer-glass-filled.png" alt="Generated PP glass filled pellets">
+            <div>
+              <span>Polypropylene</span>
+              <h3>PP Glass-Filled</h3>
+              <p>Glass-filled PP for improved strength and structural performance.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pp-fr" data-category="pp" data-keywords="polypropylene pp fr flame retardant">
+            <img src="assets/site-images/polymer-fr-black.png" alt="Generated PP flame retardant pellets">
+            <div>
+              <span>Polypropylene</span>
+              <h3>PP FR</h3>
+              <p>Flame-retardant PP grades for safer industrial and electrical applications.</p>
+            </div>
+          </a>
+          <a class="product-card" href="product-detail.html?product=pp-uv" data-category="pp" data-keywords="polypropylene pp uv stabilized outdoor">
+            <img src="assets/site-images/pp.png" alt="Generated UV stabilized PP pellets">
+            <div>
+              <span>Polypropylene</span>
+              <h3>UV-Stabilized PP</h3>
+              <p>UV-stabilized PP compounds for parts exposed to sunlight and outdoor use.</p>
+            </div>
+          </a>
+          
+          <a class="product-card" href="product-detail.html?product=tailor-made" data-category="custom" data-keywords="tailor made customized engineering compounds">
+            <img src="assets/site-images/polymer-custom-colour.png" alt="Generated tailor made polymer compound pellets">
+            <div>
+              <span>Custom</span>
+              <h3>Tailor-Made Engineering Compounds</h3>
+              <p>Custom properties developed around strength, FR, UV, color, filler, and process needs.</p>
+            </div>
+          </a>
+        </div>
+        <div class="product-list-actions">
+          <button class="button secondary" type="button" data-products-toggle>See All Products</button>
+        </div>
+      </section>
 
-          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-          <script src="assets/js/main.js"></script>
-        </body>
-      </html>
+      <section class="section tools" id="tools">
+        <div class="section-title">
+          <p class="eyebrow">Material finder</p>
+          <h2>Help visitors quickly shortlist the right compound family.</h2>
+        </div>
+        <div class="tool-grid">
+          <form class="finder-panel" data-material-finder>
+            <label>
+              Industry
+              <select name="industry">
+                <option value="automotive">Automotive</option>
+                <option value="electrical">Electrical and electronics</option>
+                <option value="medical">Medical</option>
+                <option value="appliance">Home appliances</option>
+                <option value="furniture">Furniture</option>
+                <option value="household">Household products</option>
+                <option value="industrial">Industrial components</option>
+                <option value="outdoor">Outdoor applications</option>
+              </select>
+            </label>
+            <label>
+              Required property
+              <select name="property">
+                <option value="strength">High strength / glass filled</option>
+                <option value="stiffness">High stiffness</option>
+                <option value="fr">Flame retardant</option>
+                <option value="uv">UV stabilized</option>
+                <option value="impact">High impact</option>
+                <option value="color">Color matching</option>
+                <option value="heat">Heat resistance</option>
+                <option value="dimensional">Dimensional stability</option>
+                <option value="electrical">Electrical insulation</option>
+                <option value="surface">Premium surface finish</option>
+                <option value="lightweight">Lightweight component</option>
+                <option value="cost">Cost-effective part</option>
+                <option value="moisture">Moisture control / dryness</option>
+              </select>
+            </label>
+            <label>
+              Processing
+              <select name="process">
+                <option value="injection">Injection molding</option>
+                <option value="extrusion">Extrusion suitability</option>
+                <option value="custom">Custom trial needed</option>
+              </select>
+            </label>
+            <button class="button primary" type="submit">Find Material</button>
+          </form>
+          <article class="finder-result" data-finder-result>
+            <p class="eyebrow">Suggested starting point</p>
+            <h3>PA Glass Fiber Grades</h3>
+            <p>Select your industry and property need to get a quick recommendation. Final grade selection should be confirmed after trial and testing.</p>
+            <a class="button secondary" href="#contact">Request Grade Support</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section comparison">
+        <div class="section-title narrow">
+          <p class="eyebrow">Product comparison</p>
+          <h2>Compare popular engineering compound choices.</h2>
+        </div>
+        <div class="comparison-wrap">
+          <div class="compare-controls">
+            <label>
+              First material
+              <select data-compare-a>
+                <option value="pa6">PA6</option>
+              </select>
+            </label>
+            <label>
+              Second material
+              <select data-compare-b>
+                <option value="pa66">PA66</option>
+              </select>
+            </label>
+          </div>
+          <div class="compare-table" data-compare-output></div>
+        </div>
+      </section>
+
+      <section class="section quality" id="quality">
+        <div class="section-title">
+          <p class="eyebrow">Quality testing facilities</p>
+          <h2>Every material decision is backed by testing discipline.</h2>
+        </div>
+        <div class="quality-grid">
+          <button class="quality-card" type="button" data-lab-title="Melt Flow Index" data-lab-detail="Checks polymer flow behavior so the team can judge process consistency and injection or extrusion suitability."><img src="assets/site-images/p07-04-Image52.jpg" alt="Melt flow index icon"><h3>Melt Flow Index</h3><p>Flow behavior, process consistency, and injection or extrusion suitability.</p></button>
+          <button class="quality-card" type="button" data-lab-title="Universal Testing" data-lab-detail="Measures tensile strength, elongation, and yield behavior to verify mechanical performance."><img src="assets/site-images/p07-05-Image53.jpg" alt="Universal testing machine icon"><h3>Universal Testing</h3><p>Tensile strength, elongation, yield testing, and material verification.</p></button>
+          <button class="quality-card" type="button" data-lab-title="Impact Testing" data-lab-detail="Uses Izod and Charpy testing to understand toughness and resistance to sudden impact."><img src="assets/site-images/p07-06-Image55.jpg" alt="Impact testing icon"><h3>Impact Testing</h3><p>Izod and Charpy checks for material toughness and impact strength.</p></button>
+          <button class="quality-card" type="button" data-lab-title="Density Testing" data-lab-detail="Hydrostatic density testing helps verify material composition and production consistency."><img src="assets/site-images/p08-05-Image63.jpg" alt="Density tester icon"><h3>Density Testing</h3><p>Hydrostatic density testing to verify composition and consistency.</p></button>
+          <button class="quality-card" type="button" data-lab-title="Color Matching" data-lab-detail="A spectrophotometer compares approved standards with production samples for repeatable color quality."><img src="assets/site-images/p08-06-Image65.jpg" alt="Colour spectrophotometer icon"><h3>Color Matching</h3><p>Spectrophotometer checks for accurate and repeatable color values.</p></button>
+          <button class="quality-card" type="button" data-lab-title="Ash Content" data-lab-detail="High-temperature residue testing estimates filler and inorganic content in the compound."><img src="assets/site-images/p09-03-Image71.jpg" alt="Ash content tester icon"><h3>Ash Content</h3><p>Filler and inorganic content evaluation through high-temperature residue testing.</p></button>
+        </div>
+        <article class="lab-detail" data-lab-detail-box>
+          <p class="eyebrow">Testing insight</p>
+          <h3>Melt Flow Index</h3>
+          <p>Checks polymer flow behavior so the team can judge process consistency and injection or extrusion suitability.</p>
+        </article>
+      </section>
+
+      <section class="section industries" id="industries">
+        <div class="section-title narrow">
+          <p class="eyebrow">Industries we serve</p>
+          <h2>Reliable compounds for everyday products and critical components.</h2>
+        </div>
+        <div class="industry-grid">
+          <button class="industry-card" type="button" data-fullscreen-image="assets/site-images/p10-01-Image79.jpg" data-fullscreen-title="Automotive">
+            <img src="assets/site-images/p10-01-Image79.jpg" alt="Automotive plastic parts">
+            <span>Automotive</span>
+          </button>
+          <button class="industry-card" type="button" data-fullscreen-image="assets/site-images/p11-01-Image85.jpg" data-fullscreen-title="Medical">
+            <img src="assets/site-images/p11-01-Image85.jpg" alt="Medical plastic components">
+            <span>Medical</span>
+          </button>
+          <button class="industry-card" type="button" data-fullscreen-image="assets/site-images/p11-02-Image86.jpg" data-fullscreen-title="Electronics and Home Appliances">
+            <img src="assets/site-images/p11-02-Image86.jpg" alt="Electronics and appliances parts">
+            <span>Electronics and Home Appliances</span>
+          </button>
+          <button class="industry-card" type="button" data-fullscreen-image="assets/site-images/p12-02-Image90.jpg" data-fullscreen-title="Electrical">
+            <img src="assets/site-images/p12-02-Image90.jpg" alt="Electrical plastic components">
+            <span>Electrical</span>
+          </button>
+          <button class="industry-card" type="button" data-fullscreen-image="assets/site-images/p12-01-Image89.jpg" data-fullscreen-title="Furniture">
+            <img src="assets/site-images/p12-01-Image89.jpg" alt="Furniture plastic components">
+            <span>Furniture</span>
+          </button>
+          <button class="industry-card" type="button" data-fullscreen-image="assets/site-images/p10-02-Image80.jpg" data-fullscreen-title="Mobility">
+            <img src="assets/site-images/p10-02-Image80.jpg" alt="Mobility plastic components">
+            <span>Mobility</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="section-title">
+          <p class="eyebrow">How we work</p>
+          <h2>A clear path from customer requirement to mass production.</h2>
+        </div>
+        <ol class="process-list">
+          <li><span>01</span>Understanding customer's requirements</li>
+          <li><span>02</span>R&D and grade planning</li>
+          <li><span>03</span>Sample development</li>
+          <li><span>04</span>Customer-end trials</li>
+          <li><span>05</span>Critical tests and approval</li>
+          <li><span>06</span>Final sample freeze</li>
+          <li><span>07</span>Mass production</li>
+        </ol>
+      </section>
+
+ 
+
+      <section class="section trust">
+        <div class="section-title narrow">
+          <p class="eyebrow">Trust and compliance</p>
+          <h2>Quality-first manufacturing for repeatable customer approvals.</h2>
+        </div>
+        <div class="trust-grid">
+          <article><strong>ISO-ready systems</strong><span>Documented quality checks and process discipline.</span></article>
+          <article><strong>RoHS / REACH support</strong><span>Compliance-ready discussion for customer-specific requirements.</span></article>
+          <article><strong>Batch testing</strong><span>MFI, impact, tensile, density, color, moisture, and ash checks.</span></article>
+          <article><strong>Sample approval</strong><span>Trial support before freezing the final sample for production.</span></article>
+        </div>
+      </section>
+
+      <section class="section blog">
+        <div class="section-title narrow">
+          <p class="eyebrow">Technical blog</p>
+          <h2>Helpful polymer knowledge for buyers and engineers.</h2>
+        </div>
+        <div class="blog-grid">
+          <article><h3>What is polymer compounding?</h3><p>How base polymers, fillers, additives, and colors are blended to create application-ready materials.</p><a href="#contact">Ask Mirai</a></article>
+          <article><h3>PA6 vs PA66</h3><p>A practical difference guide for strength, heat performance, and part selection.</p><a href="product-detail.html?product=nylon-pa6">View PA grades</a></article>
+          <article><h3>Why glass-filled grades?</h3><p>Where GF10% to GF50% reinforcement helps stiffness, strength, and dimensional stability.</p><a href="product-detail.html?product=pa-gf">Explore GF grades</a></article>
+          <article><h3>FR grades for electrical parts</h3><p>When flame-retardant compounds are important for safer electrical and electronics applications.</p><a href="#products">See FR products</a></article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact us</p>
+          <h2>Send Your Grade, Color, Filler, FR, UV, or Application Requirement.</h2>
+          <div class="contact-details">
+            <p><a href="tel:+917056777888">+91-7056777888</a> / <a href="tel:+919911548888">+91-9911548888</a></p>
+            <p><a href="mailto:info@miraiglobalpolymers.com">info@miraiglobalpolymers.com</a><br><a href="mailto:sales@miraiglobalpolymers.com">sales@miraiglobalpolymers.com</a></p>
+            <p>Suncity Industrial Park, Sector-M12, IMT Manesar, Gurugram-122052, Haryana, India</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:sales@miraiglobalpolymers.com?subject=Polymer%20compound%20inquiry">Email Sales</a>
+            <a class="button secondary" href="https://wa.me/917056777888" target="_blank" rel="noreferrer">WhatsApp</a>
+          </div>
+        </div>
+
+        <form class="quote-form" data-quote-form>
+          <label>
+            Name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>
+            Company
+            <input name="company" autocomplete="organization">
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>
+            Product Need
+            <select name="product">
+              <option>Polyamide compound</option>
+              <option>PBT compound</option>
+              <option>ABS / SAN compound</option>
+              <option>Polycarbonate compound</option>
+              <option>Polypropylene compound</option>
+              <option>Custom colour / tailor-made compound</option>
+            </select>
+          </label>
+          <label>
+            Base Polymer
+            <input name="base_polymer" placeholder="PA, PBT, ABS, PC, PP">
+          </label>
+          <label>
+            Filler / Additive
+            <input name="filler" placeholder="GF %, talc %, FR, UV, impact">
+          </label>
+          <label>
+            Application
+            <input name="application" placeholder="Automotive, electrical, appliance...">
+          </label>
+          <label>
+            Monthly Quantity
+            <input name="quantity" placeholder="Example: 500 kg / month">
+          </label>
+          <label class="full">
+            Requirement
+            <textarea name="message" rows="5" placeholder="Mention grade, filler %, FR/UV need, color, application, and expected quantity."></textarea>
+          </label>
+          <button class="button primary full" type="submit">Send Inquiry</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="assets/site-images/p03-02-Image32.jpg" alt="Mirai Global Polymers logo">
+      <p>Mirai Global Polymers Pvt. Ltd. | Your Trusted Partner in Innovative Polymer Solutions</p>
+      <a href="https://www.miraiglobalpolymers.com" target="_blank" rel="noreferrer">www.miraiglobalpolymers.com</a>
+    </footer>
+
+    <div class="image-lightbox" data-lightbox hidden>
+      <button class="lightbox-close" type="button" aria-label="Close fullscreen image" data-lightbox-close>Close</button>
+      <img data-lightbox-image alt="">
+      <p data-lightbox-title></p>
+    </div>
+
+    <a class="floating-whatsapp" href="https://wa.me/917056777888" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
